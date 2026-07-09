@@ -1,0 +1,812 @@
+/* =====================================================
+   SecureAuth UI
+   Modern Responsive Authentication Interface
+===================================================== */
+
+/* Google Font */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#f5f7fb;
+
+    color:#1f2937;
+
+    overflow-x:hidden;
+
+}
+
+/* ===========================================
+                Links
+=========================================== */
+
+a{
+
+    text-decoration:none;
+
+}
+
+/* ===========================================
+                Navbar
+=========================================== */
+
+.navbar{
+
+    background:rgba(22,28,45,.88);
+
+    backdrop-filter:blur(15px);
+
+    transition:.4s;
+
+    padding:15px 0;
+
+}
+
+.navbar-brand{
+
+    font-size:1.55rem;
+
+    font-weight:700;
+
+    letter-spacing:.5px;
+
+}
+
+.navbar-brand i{
+
+    color:#7c5cff;
+
+    margin-right:8px;
+
+}
+
+.nav-link{
+
+    color:white !important;
+
+    font-weight:500;
+
+    margin-left:20px;
+
+    transition:.3s;
+
+}
+
+.nav-link:hover{
+
+    color:#a78bfa !important;
+
+}
+
+.navbar .btn{
+
+    border-radius:50px;
+
+    font-weight:600;
+
+    padding:10px 28px;
+
+}
+
+/* ===========================================
+                Hero Section
+=========================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,
+    #312e81 0%,
+    #4338ca 45%,
+    #6366f1 100%);
+
+    color:white;
+
+    padding-top:80px;
+
+}
+
+.hero h1{
+
+    font-size:3.7rem;
+
+    font-weight:700;
+
+    line-height:1.2;
+
+    margin-bottom:20px;
+
+}
+
+.hero p{
+
+    font-size:18px;
+
+    color:#eef2ff;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+.hero .badge{
+
+    font-size:14px;
+
+    border-radius:30px;
+
+}
+
+.hero .btn{
+
+    padding:14px 35px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.hero .btn:hover{
+
+    transform:translateY(-4px);
+
+}
+
+/* ===========================================
+                Hero Card
+=========================================== */
+
+.hero-card{
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.18);
+
+    border-radius:30px;
+
+    padding:60px 40px;
+
+    width:90%;
+
+    margin:auto;
+
+    color:white;
+
+    box-shadow:0 20px 60px rgba(0,0,0,.25);
+
+    animation:floatCard 4s ease-in-out infinite;
+
+}
+
+.hero-card i{
+
+    font-size:90px;
+
+    color:#ffffff;
+
+    margin-bottom:20px;
+
+}
+
+.hero-card h3{
+
+    font-weight:700;
+
+    margin-bottom:15px;
+
+}
+
+.hero-card p{
+
+    font-size:17px;
+
+    color:#f3f4f6;
+
+}
+
+/* ===========================================
+                Section Titles
+=========================================== */
+
+.section-title{
+
+    font-size:2.3rem;
+
+    font-weight:700;
+
+    color:#1e293b;
+
+}
+
+.section-subtitle{
+
+    color:#6b7280;
+
+    margin-top:10px;
+
+    font-size:17px;
+
+}
+
+/* ===========================================
+                Buttons
+=========================================== */
+
+.btn-primary{
+
+    background:#6366f1;
+
+    border:none;
+
+}
+
+.btn-primary:hover{
+
+    background:#4f46e5;
+
+}
+
+.btn-outline-light:hover{
+
+    color:#4f46e5;
+
+}
+
+.btn-outline-primary{
+
+    border-color:#6366f1;
+
+    color:#6366f1;
+
+}
+
+.btn-outline-primary:hover{
+
+    background:#6366f1;
+
+    color:white;
+
+}
+
+/* ===========================================
+                Animation
+=========================================== */
+
+@keyframes floatCard{
+
+0%{
+
+transform:translateY(0px);
+
+}
+
+50%{
+
+transform:translateY(-12px);
+
+}
+
+100%{
+
+transform:translateY(0px);
+
+}
+
+}
+
+.fade-up{
+
+    animation:fadeUp .8s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translateY(40px);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+/* ===========================================
+                Feature Cards
+=========================================== */
+
+#features{
+
+    padding:100px 0;
+
+    background:#ffffff;
+
+}
+
+.feature-card{
+
+    background:#ffffff;
+
+    border-radius:25px;
+
+    padding:40px 30px;
+
+    text-align:center;
+
+    transition:.4s;
+
+    box-shadow:0 10px 35px rgba(0,0,0,.08);
+
+    height:100%;
+
+}
+
+.feature-card:hover{
+
+    transform:translateY(-12px);
+
+    box-shadow:0 20px 45px rgba(99,102,241,.25);
+
+}
+
+.feature-icon{
+
+    width:90px;
+
+    height:90px;
+
+    margin:auto;
+
+    margin-bottom:25px;
+
+    border-radius:50%;
+
+    background:linear-gradient(135deg,#6366f1,#8b5cf6);
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    color:#fff;
+
+    font-size:38px;
+
+}
+
+.feature-card h4{
+
+    font-weight:700;
+
+    margin-bottom:18px;
+
+}
+
+.feature-card p{
+
+    color:#6b7280;
+
+    line-height:1.8;
+
+}
+
+/* ===========================================
+                About
+=========================================== */
+
+.about-section{
+
+    background:#f8f9ff;
+
+}
+
+.about-section h2{
+
+    font-size:2.5rem;
+
+    font-weight:700;
+
+    margin-bottom:25px;
+
+}
+
+.about-section p{
+
+    color:#6b7280;
+
+    line-height:1.9;
+
+}
+
+.about-section li{
+
+    font-size:17px;
+
+    margin-bottom:15px;
+
+}
+
+/* ===========================================
+                Statistics Card
+=========================================== */
+
+.stats-card{
+
+    background:#ffffff;
+
+    border-radius:30px;
+
+    padding:50px;
+
+    box-shadow:0 15px 45px rgba(0,0,0,.08);
+
+}
+
+.stats-card h2{
+
+    color:#6366f1;
+
+    font-weight:700;
+
+}
+
+.stats-card p{
+
+    color:#6b7280;
+
+}
+
+/* ===========================================
+                Contact
+=========================================== */
+
+#contact{
+
+    padding:100px 0;
+
+    background:#ffffff;
+
+}
+
+.contact-card{
+
+    background:#ffffff;
+
+    border-radius:25px;
+
+    padding:60px;
+
+    box-shadow:0 12px 40px rgba(0,0,0,.08);
+
+}
+
+.contact-icon{
+
+    font-size:70px;
+
+    color:#6366f1;
+
+    margin-bottom:20px;
+
+}
+
+/* ===========================================
+            Login/Register Forms
+=========================================== */
+
+.form-section{
+
+    min-height:100vh;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    padding:120px 20px 60px;
+
+    background:linear-gradient(135deg,#312e81,#6366f1);
+
+}
+
+.form-section .card{
+
+    border:none;
+
+    border-radius:30px;
+
+    background:rgba(255,255,255,.97);
+
+    box-shadow:0 20px 60px rgba(0,0,0,.20);
+
+}
+
+.card-body{
+
+    padding:45px;
+
+}
+
+.form-control{
+
+    border-radius:14px;
+
+    padding:13px;
+
+    border:1px solid #d1d5db;
+
+}
+
+.form-control:focus{
+
+    border-color:#6366f1;
+
+    box-shadow:0 0 12px rgba(99,102,241,.30);
+
+}
+
+.input-group-text{
+
+    background:#6366f1;
+
+    color:white;
+
+    border:none;
+
+}
+
+.btn-success{
+
+    background:#6366f1;
+
+    border:none;
+
+    border-radius:14px;
+
+    padding:12px;
+
+    font-weight:600;
+
+}
+
+.btn-success:hover{
+
+    background:#4f46e5;
+
+}
+
+.btn-primary{
+
+    border-radius:14px;
+
+}
+
+/* ===========================================
+                Messages
+=========================================== */
+
+.success{
+
+    color:#16a34a;
+
+    font-weight:600;
+
+}
+
+.error{
+
+    color:#dc2626;
+
+    font-weight:600;
+
+}
+
+#usernameMessage,
+#emailMessage,
+#strengthMessage,
+#matchMessage{
+
+    display:block;
+
+    margin-top:8px;
+
+    font-size:14px;
+
+}
+
+/* ===========================================
+                Footer
+=========================================== */
+
+footer{
+
+    background:#111827;
+
+    color:white;
+
+    padding:45px 0;
+
+}
+
+footer h5{
+
+    font-weight:700;
+
+}
+
+footer p{
+
+    color:#d1d5db;
+
+    margin-bottom:8px;
+
+}
+
+/* ===========================================
+            Responsive Design
+=========================================== */
+
+@media(max-width:991px){
+
+.hero{
+
+text-align:center;
+
+padding-top:130px;
+
+}
+
+.hero h1{
+
+font-size:2.8rem;
+
+}
+
+.hero-card{
+
+margin-top:45px;
+
+}
+
+.navbar-nav{
+
+text-align:center;
+
+margin-top:20px;
+
+}
+
+.navbar .btn{
+
+margin-top:15px;
+
+}
+
+.stats-card{
+
+margin-top:40px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:2.2rem;
+
+}
+
+.hero p{
+
+font-size:16px;
+
+}
+
+.hero-card{
+
+padding:40px;
+
+}
+
+.hero-card i{
+
+font-size:70px;
+
+}
+
+.feature-card{
+
+padding:30px;
+
+}
+
+.contact-card{
+
+padding:35px;
+
+}
+
+.card-body{
+
+padding:30px;
+
+}
+
+}
+
+@media(max-width:576px){
+
+.hero{
+
+padding:120px 0 70px;
+
+}
+
+.hero h1{
+
+font-size:1.9rem;
+
+}
+
+.section-title{
+
+font-size:2rem;
+
+}
+
+.about-section h2{
+
+font-size:2rem;
+
+}
+
+.contact-card{
+
+padding:25px;
+
+}
+
+.stats-card{
+
+padding:25px;
+
+}
+
+footer{
+
+text-align:center;
+
+}
+
+}
